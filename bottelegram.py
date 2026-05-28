@@ -1,8 +1,8 @@
 import telebot
 
-CHAVA_API = "8572121660:AAFmKRfNnDClCrNvaNLJIP16IF8_1C44H3A"
+CHAVE_API = "SUA_CHAVE_AQUI"
 
-bot = telebot.TeleBot(CHAVA_API)
+bot = telebot.TeleBot(CHAVE_API)
 
 
 @bot.message_handler(commands=['pizza'])
